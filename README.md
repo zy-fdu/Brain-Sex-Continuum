@@ -1,4 +1,4 @@
-# Brain-Sex-Continuum (version 1.0)
+# Brain-Sex-Continuum (version 1.1)
 
 Key words: brain sex continuum
 
