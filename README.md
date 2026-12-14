@@ -26,7 +26,7 @@ revising the problems that assign the calculated BSC to the 3rd column.
 This toolbox contains function for computing the brain sex continuum.
 
 computeBSC.m is the main function for computing the brain sex continuum.<br> 
-*_regcoef.mat are coefficients derived from UKB and HCP for regressing out age to its third order term, the intercept term is also included.<br>
+*_regcoef.mat are coefficients derived from the training sets for regressing out age to its third order term, the intercept term is also included.<br>
 *_SVMcoef.mat are trained coefficients of the SVM classifier for computing the brain sex continuum.
 The toolbox runs under MATLAB circumstance.
 
@@ -50,8 +50,8 @@ Young subject(s) (subject(s) younger than around 20 y.o.) are not recommended fo
 ### UseEmpiricalRegCoef:
 	
 1 = use, 0 = not use.<br>
-Indicator of whether using regression coefficients from UKB and HCP for regressing out age-related terms from FC.<br>
-If used, UKB coefficients will be used for regressing subjects older than 45, and HCP coefficients will be used for subjects younger than 45.<br>
+Indicator of whether using regression coefficients from the training sets for regressing out age-related terms from FC.<br>
+If used, coefficients for older individuals will be used for regressing subjects older than 45, and coefficients for younger individuals will be used for subjects younger than 45.<br>
 Require at least 10 subjects input for not using empirical coefficient. 
    
 ---
